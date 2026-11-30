@@ -17,8 +17,8 @@ I operate at the intersection of **IT Infrastructure** and **Software Developmen
 <a href="https://www.linkedin.com/in/kailo-santos/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-KAILO--SANTOS-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0xOSAwaC0xNFExIDAgMSAxMXYxNFExIDI0IDUgMjRoMTRxNCAwIDQtNFY1cTAtNC00LTR6TTcuMDUgMjBINS4zOFY5LjAyaDEuNjdWMjB6TTYuMjIgOC4yNGMtLjU0IDAtLjk4LS40NS0uOTgtLjk5IDAtLjU0LjQ0LS45OS45OC0uOTkuNTQgMCAuOTguNDUuOTguOTkgMCAuNTQtLjQ0Ljk5LS45OC45OXptMTMuNzggMTEuNzZoLTEuNjd2LTUuNTJjMC0xLjM1LS40OC0yLjI3LTEuNjgtMi4yNy0uOTIgMC0xLjQ3LjYyLTEuNzEgMS4yMi0uMDkuMjEtLjExLjUxLS4xMS44MXY1Ljc2aC0xLjY3cy4wMi05Ljk2IDAtMTEuMDFoMS42N3YxLjU2Yy4yMi0uMzUuNjQtLjg2IDEuNTYtLjg2IDIuMjggMCA0IDEuNDkgNCA0LjY2djUuNjV6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==" alt="LinkedIn" />
 </a>
-  <a href="https://www.instagram.com/kailo.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-kailo.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://www.instagram.com/kailo_santos/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-kailo_santos-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
